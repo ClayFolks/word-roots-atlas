@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Word Roots Atlas",
+    "slug": "word-roots-atlas",
+    "version": "1.0.0",
+    "description": "Trace everyday English words back through the languages that carried them. Made by Farbod Yekta.",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1f3a5f"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.clayfolks.wordroots"
+    },
+    "android": {
+      "package": "com.clayfolks.wordroots",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#1f3a5f"
+      }
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    }
+  }
+}
