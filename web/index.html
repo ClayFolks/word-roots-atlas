@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Word Roots Atlas</title>
+  <meta name="description" content="Trace everyday English words back through the languages that carried them.">
+  <meta name="theme-color" content="#1f3a5f">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <img src="icons/icon.svg" alt="" width="34" height="34">
+      <span>Word Roots <em>Atlas</em></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#/" data-nav="atlas">Atlas</a>
+      <a href="#/quiz" data-nav="quiz">Quiz</a>
+      <a href="#/languages" data-nav="languages">Languages</a>
+    </nav>
+    <span id="mode" class="mode" title="Where the data comes from"></span>
+  </header>
+  <main id="view" tabindex="-1">
+    <p class="loading">Unfolding the atlas…</p>
+  </main>
+  <footer class="foot">
+    <span>Etymologies are short summaries based on standard references, and dates are approximate. Live definitions come from the Free Dictionary API.</span>
+    <a href="https://github.com/ClayFolks/word-roots-atlas">Source on GitHub</a>
+  </footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
