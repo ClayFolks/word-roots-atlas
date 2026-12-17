@@ -1,0 +1,2022 @@
+[
+  {
+    "slug": "coffee",
+    "word": "coffee",
+    "origin": "Arabic",
+    "root": "qahwa",
+    "rootMeaning": "a drink brewed from beans",
+    "category": "food",
+    "firstRecorded": "1590s",
+    "path": [
+      {
+        "language": "Arabic",
+        "form": "qahwa"
+      },
+      {
+        "language": "Turkish",
+        "form": "kahve"
+      },
+      {
+        "language": "Italian",
+        "form": "caffè"
+      },
+      {
+        "language": "English",
+        "form": "coffee"
+      }
+    ],
+    "fact": "The Ottoman coffeehouse carried the word west; Italian merchants in Venice gave English its spelling."
+  },
+  {
+    "slug": "sugar",
+    "word": "sugar",
+    "origin": "Sanskrit",
+    "root": "śarkarā",
+    "rootMeaning": "grit, ground sugar",
+    "category": "food",
+    "firstRecorded": "c.1300",
+    "path": [
+      {
+        "language": "Sanskrit",
+        "form": "śarkarā"
+      },
+      {
+        "language": "Persian",
+        "form": "shakar"
+      },
+      {
+        "language": "Arabic",
+        "form": "sukkar"
+      },
+      {
+        "language": "Medieval Latin",
+        "form": "succarum"
+      },
+      {
+        "language": "Old French",
+        "form": "sucre"
+      },
+      {
+        "language": "English",
+        "form": "sugar"
+      }
+    ],
+    "fact": "The same Sanskrit word also gave us \"saccharine\" by a separate route through Greek."
+  },
+  {
+    "slug": "orange",
+    "word": "orange",
+    "origin": "Sanskrit",
+    "root": "nāraṅga",
+    "rootMeaning": "orange tree",
+    "category": "food",
+    "firstRecorded": "c.1300",
+    "path": [
+      {
+        "language": "Sanskrit",
+        "form": "nāraṅga"
+      },
+      {
+        "language": "Persian",
+        "form": "nārang"
+      },
+      {
+        "language": "Arabic",
+        "form": "nāranj"
+      },
+      {
+        "language": "Old French",
+        "form": "orenge"
+      },
+      {
+        "language": "English",
+        "form": "orange"
+      }
+    ],
+    "fact": "The fruit was named first; English only started calling the colour \"orange\" in the 1500s."
+  },
+  {
+    "slug": "candy",
+    "word": "candy",
+    "origin": "Sanskrit",
+    "root": "khaṇḍa",
+    "rootMeaning": "a piece of sugar",
+    "category": "food",
+    "firstRecorded": "late 1200s",
+    "path": [
+      {
+        "language": "Sanskrit",
+        "form": "khaṇḍa"
+      },
+      {
+        "language": "Persian",
+        "form": "qand"
+      },
+      {
+        "language": "Arabic",
+        "form": "qandī"
+      },
+      {
+        "language": "Old French",
+        "form": "sucre candi"
+      },
+      {
+        "language": "English",
+        "form": "candy"
+      }
+    ],
+    "fact": "It began as \"sugar candy\": crystallised sugar sold in lumps."
+  },
+  {
+    "slug": "lemon",
+    "word": "lemon",
+    "origin": "Persian",
+    "root": "līmūn",
+    "rootMeaning": "citrus fruit",
+    "category": "food",
+    "firstRecorded": "c.1400",
+    "path": [
+      {
+        "language": "Persian",
+        "form": "līmūn"
+      },
+      {
+        "language": "Arabic",
+        "form": "laymūn"
+      },
+      {
+        "language": "Old French",
+        "form": "limon"
+      },
+      {
+        "language": "English",
+        "form": "lemon"
+      }
+    ],
+    "fact": "Lemons travelled from the Persian world to the Mediterranean with Arab traders."
+  },
+  {
+    "slug": "spinach",
+    "word": "spinach",
+    "origin": "Persian",
+    "root": "aspānākh",
+    "rootMeaning": "green leaf vegetable",
+    "category": "food",
+    "firstRecorded": "late 1300s",
+    "path": [
+      {
+        "language": "Persian",
+        "form": "aspānākh"
+      },
+      {
+        "language": "Arabic",
+        "form": "isbānākh"
+      },
+      {
+        "language": "Medieval Latin",
+        "form": "spinachium"
+      },
+      {
+        "language": "Old French",
+        "form": "espinache"
+      },
+      {
+        "language": "English",
+        "form": "spinach"
+      }
+    ],
+    "fact": "Spinach was grown in Persia long before it reached Spain and then the rest of Europe."
+  },
+  {
+    "slug": "pistachio",
+    "word": "pistachio",
+    "origin": "Persian",
+    "root": "pista",
+    "rootMeaning": "pistachio nut",
+    "category": "food",
+    "firstRecorded": "1400s",
+    "path": [
+      {
+        "language": "Persian",
+        "form": "pista"
+      },
+      {
+        "language": "Greek",
+        "form": "pistákion"
+      },
+      {
+        "language": "Latin",
+        "form": "pistacium"
+      },
+      {
+        "language": "Italian",
+        "form": "pistacchio"
+      },
+      {
+        "language": "English",
+        "form": "pistachio"
+      }
+    ],
+    "fact": "Iran is still one of the largest pistachio growers in the world."
+  },
+  {
+    "slug": "peach",
+    "word": "peach",
+    "origin": "Latin",
+    "root": "persicum (malum)",
+    "rootMeaning": "\"Persian apple\"",
+    "category": "food",
+    "firstRecorded": "late 1300s",
+    "path": [
+      {
+        "language": "Latin",
+        "form": "persicum (malum)"
+      },
+      {
+        "language": "Old French",
+        "form": "pesche"
+      },
+      {
+        "language": "English",
+        "form": "peach"
+      }
+    ],
+    "fact": "Romans thought the fruit came from Persia, so they named it after it. It actually started in China."
+  },
+  {
+    "slug": "kebab",
+    "word": "kebab",
+    "origin": "Arabic",
+    "root": "kabāb",
+    "rootMeaning": "grilled meat",
+    "category": "food",
+    "firstRecorded": "1690s",
+    "path": [
+      {
+        "language": "Arabic",
+        "form": "kabāb"
+      },
+      {
+        "language": "Turkish",
+        "form": "kebap"
+      },
+      {
+        "language": "English",
+        "form": "kebab"
+      }
+    ],
+    "fact": "English writers spelt it cabob, kabob and kebob before kebab won out."
+  },
+  {
+    "slug": "yogurt",
+    "word": "yogurt",
+    "origin": "Turkish",
+    "root": "yoğurt",
+    "rootMeaning": "thickened milk",
+    "category": "food",
+    "firstRecorded": "1620s",
+    "path": [
+      {
+        "language": "Turkish",
+        "form": "yoğurt"
+      },
+      {
+        "language": "English",
+        "form": "yogurt"
+      }
+    ],
+    "fact": "The ğ in yoğurt is silent in Turkish, which is why English spellings varied so much."
+  },
+  {
+    "slug": "chocolate",
+    "word": "chocolate",
+    "origin": "Nahuatl",
+    "root": "chocolātl",
+    "rootMeaning": "a drink made from cacao",
+    "category": "food",
+    "firstRecorded": "1600s",
+    "path": [
+      {
+        "language": "Nahuatl",
+        "form": "chocolātl"
+      },
+      {
+        "language": "Spanish",
+        "form": "chocolate"
+      },
+      {
+        "language": "English",
+        "form": "chocolate"
+      }
+    ],
+    "fact": "The Aztecs drank chocolate bitter and spiced; sugar came later in Europe."
+  },
+  {
+    "slug": "tomato",
+    "word": "tomato",
+    "origin": "Nahuatl",
+    "root": "tomatl",
+    "rootMeaning": "swelling fruit",
+    "category": "food",
+    "firstRecorded": "1600s",
+    "path": [
+      {
+        "language": "Nahuatl",
+        "form": "tomatl"
+      },
+      {
+        "language": "Spanish",
+        "form": "tomate"
+      },
+      {
+        "language": "English",
+        "form": "tomato"
+      }
+    ],
+    "fact": "English said \"tomate\" at first; the -o ending probably came from \"potato\"."
+  },
+  {
+    "slug": "avocado",
+    "word": "avocado",
+    "origin": "Nahuatl",
+    "root": "āhuacatl",
+    "rootMeaning": "avocado fruit",
+    "category": "food",
+    "firstRecorded": "1760s",
+    "path": [
+      {
+        "language": "Nahuatl",
+        "form": "āhuacatl"
+      },
+      {
+        "language": "Spanish",
+        "form": "aguacate"
+      },
+      {
+        "language": "English",
+        "form": "avocado"
+      }
+    ],
+    "fact": "Spanish speakers swapped the word for the familiar \"avocado\" (an old form of abogado, lawyer)."
+  },
+  {
+    "slug": "potato",
+    "word": "potato",
+    "origin": "Taíno",
+    "root": "batata",
+    "rootMeaning": "sweet potato",
+    "category": "food",
+    "firstRecorded": "1560s",
+    "path": [
+      {
+        "language": "Taíno",
+        "form": "batata"
+      },
+      {
+        "language": "Spanish",
+        "form": "patata"
+      },
+      {
+        "language": "English",
+        "form": "potato"
+      }
+    ],
+    "fact": "The word first meant the sweet potato; the common potato borrowed the name later."
+  },
+  {
+    "slug": "barbecue",
+    "word": "barbecue",
+    "origin": "Taíno",
+    "root": "barbakoa",
+    "rootMeaning": "a raised wooden frame",
+    "category": "food",
+    "firstRecorded": "1660s",
+    "path": [
+      {
+        "language": "Taíno",
+        "form": "barbakoa"
+      },
+      {
+        "language": "Spanish",
+        "form": "barbacoa"
+      },
+      {
+        "language": "English",
+        "form": "barbecue"
+      }
+    ],
+    "fact": "The original barbacoa was a frame of sticks used to cook or sleep on."
+  },
+  {
+    "slug": "jerky",
+    "word": "jerky",
+    "origin": "Quechua",
+    "root": "ch'arki",
+    "rootMeaning": "dried meat",
+    "category": "food",
+    "firstRecorded": "1700s",
+    "path": [
+      {
+        "language": "Quechua",
+        "form": "ch'arki"
+      },
+      {
+        "language": "Spanish",
+        "form": "charqui"
+      },
+      {
+        "language": "English",
+        "form": "jerky"
+      }
+    ],
+    "fact": "Andean peoples freeze-dried and sun-dried meat to keep it for months."
+  },
+  {
+    "slug": "ketchup",
+    "word": "ketchup",
+    "origin": "Hokkien Chinese",
+    "root": "kê-tsiap",
+    "rootMeaning": "fish sauce",
+    "category": "food",
+    "firstRecorded": "1690s",
+    "path": [
+      {
+        "language": "Hokkien Chinese",
+        "form": "kê-tsiap"
+      },
+      {
+        "language": "Malay",
+        "form": "kicap"
+      },
+      {
+        "language": "English",
+        "form": "ketchup"
+      }
+    ],
+    "fact": "Early ketchups were made from fish, mushrooms or walnuts. Tomato came much later."
+  },
+  {
+    "slug": "tea",
+    "word": "tea",
+    "origin": "Hokkien Chinese",
+    "root": "tê",
+    "rootMeaning": "tea",
+    "category": "food",
+    "firstRecorded": "1650s",
+    "path": [
+      {
+        "language": "Hokkien Chinese",
+        "form": "tê"
+      },
+      {
+        "language": "Dutch",
+        "form": "thee"
+      },
+      {
+        "language": "English",
+        "form": "tea"
+      }
+    ],
+    "fact": "Countries that got tea by sea say \"tea\"; those that got it overland say \"chai\", from Mandarin chá."
+  },
+  {
+    "slug": "kumquat",
+    "word": "kumquat",
+    "origin": "Cantonese",
+    "root": "kam kwat",
+    "rootMeaning": "golden orange",
+    "category": "food",
+    "firstRecorded": "1690s",
+    "path": [
+      {
+        "language": "Cantonese",
+        "form": "kam kwat"
+      },
+      {
+        "language": "English",
+        "form": "kumquat"
+      }
+    ],
+    "fact": "You eat a kumquat whole, sweet peel included."
+  },
+  {
+    "slug": "wok",
+    "word": "wok",
+    "origin": "Cantonese",
+    "root": "wohk",
+    "rootMeaning": "cooking pan",
+    "category": "food",
+    "firstRecorded": "1950s",
+    "path": [
+      {
+        "language": "Cantonese",
+        "form": "wohk"
+      },
+      {
+        "language": "English",
+        "form": "wok"
+      }
+    ],
+    "fact": "One of the most recent words in the atlas, brought over by Cantonese cooks abroad."
+  },
+  {
+    "slug": "curry",
+    "word": "curry",
+    "origin": "Tamil",
+    "root": "kari",
+    "rootMeaning": "sauce, relish",
+    "category": "food",
+    "firstRecorded": "1590s",
+    "path": [
+      {
+        "language": "Tamil",
+        "form": "kari"
+      },
+      {
+        "language": "Portuguese",
+        "form": "caril"
+      },
+      {
+        "language": "English",
+        "form": "curry"
+      }
+    ],
+    "fact": "Portuguese traders in South India picked up the word first."
+  },
+  {
+    "slug": "mango",
+    "word": "mango",
+    "origin": "Tamil",
+    "root": "mān-kāy",
+    "rootMeaning": "mango fruit",
+    "category": "food",
+    "firstRecorded": "1580s",
+    "path": [
+      {
+        "language": "Tamil",
+        "form": "mān-kāy"
+      },
+      {
+        "language": "Malay",
+        "form": "mangga"
+      },
+      {
+        "language": "Portuguese",
+        "form": "manga"
+      },
+      {
+        "language": "English",
+        "form": "mango"
+      }
+    ],
+    "fact": "The Tamil word means something like \"unripe fruit of the mango tree\"."
+  },
+  {
+    "slug": "cookie",
+    "word": "cookie",
+    "origin": "Dutch",
+    "root": "koekje",
+    "rootMeaning": "little cake",
+    "category": "food",
+    "firstRecorded": "1700s",
+    "path": [
+      {
+        "language": "Dutch",
+        "form": "koekje"
+      },
+      {
+        "language": "English",
+        "form": "cookie"
+      }
+    ],
+    "fact": "Dutch settlers in New Amsterdam (now New York) brought the word to American English."
+  },
+  {
+    "slug": "bazaar",
+    "word": "bazaar",
+    "origin": "Persian",
+    "root": "bāzār",
+    "rootMeaning": "market",
+    "category": "travel",
+    "firstRecorded": "1590s",
+    "path": [
+      {
+        "language": "Persian",
+        "form": "bāzār"
+      },
+      {
+        "language": "Italian",
+        "form": "bazarro"
+      },
+      {
+        "language": "English",
+        "form": "bazaar"
+      }
+    ],
+    "fact": "Tehran's Grand Bazaar has more than ten kilometres of covered passages."
+  },
+  {
+    "slug": "caravan",
+    "word": "caravan",
+    "origin": "Persian",
+    "root": "kārvān",
+    "rootMeaning": "group of travellers",
+    "category": "travel",
+    "firstRecorded": "1590s",
+    "path": [
+      {
+        "language": "Persian",
+        "form": "kārvān"
+      },
+      {
+        "language": "French",
+        "form": "caravane"
+      },
+      {
+        "language": "English",
+        "form": "caravan"
+      }
+    ],
+    "fact": "The British \"caravan\" (a trailer home) and the American \"van\" both come from this Persian word."
+  },
+  {
+    "slug": "kiosk",
+    "word": "kiosk",
+    "origin": "Persian",
+    "root": "kūshk",
+    "rootMeaning": "pavilion, palace",
+    "category": "home",
+    "firstRecorded": "1620s",
+    "path": [
+      {
+        "language": "Persian",
+        "form": "kūshk"
+      },
+      {
+        "language": "Turkish",
+        "form": "köşk"
+      },
+      {
+        "language": "French",
+        "form": "kiosque"
+      },
+      {
+        "language": "English",
+        "form": "kiosk"
+      }
+    ],
+    "fact": "A word for a royal garden pavilion now names a newsstand or a self-checkout screen."
+  },
+  {
+    "slug": "divan",
+    "word": "divan",
+    "origin": "Persian",
+    "root": "dēvān",
+    "rootMeaning": "register, council",
+    "category": "home",
+    "firstRecorded": "1580s",
+    "path": [
+      {
+        "language": "Persian",
+        "form": "dēvān"
+      },
+      {
+        "language": "Turkish",
+        "form": "divan"
+      },
+      {
+        "language": "French",
+        "form": "divan"
+      },
+      {
+        "language": "English",
+        "form": "divan"
+      }
+    ],
+    "fact": "Council rooms had long cushioned benches, and over time the benches took the name."
+  },
+  {
+    "slug": "pajamas",
+    "word": "pajamas",
+    "origin": "Persian",
+    "root": "pāy-jāma",
+    "rootMeaning": "leg garment",
+    "category": "home",
+    "firstRecorded": "1800s",
+    "path": [
+      {
+        "language": "Persian",
+        "form": "pāy-jāma"
+      },
+      {
+        "language": "Hindi",
+        "form": "pājāma"
+      },
+      {
+        "language": "English",
+        "form": "pajamas"
+      }
+    ],
+    "fact": "Pāy means leg and jāma means garment."
+  },
+  {
+    "slug": "khaki",
+    "word": "khaki",
+    "origin": "Persian",
+    "root": "khāk",
+    "rootMeaning": "dust-coloured",
+    "category": "home",
+    "firstRecorded": "1840s",
+    "path": [
+      {
+        "language": "Persian",
+        "form": "khāk"
+      },
+      {
+        "language": "Hindi",
+        "form": "khākī"
+      },
+      {
+        "language": "English",
+        "form": "khaki"
+      }
+    ],
+    "fact": "Uniforms were dyed the colour of dust so they would be harder to see."
+  },
+  {
+    "slug": "taffeta",
+    "word": "taffeta",
+    "origin": "Persian",
+    "root": "tāfta",
+    "rootMeaning": "twisted, woven",
+    "category": "home",
+    "firstRecorded": "late 1300s",
+    "path": [
+      {
+        "language": "Persian",
+        "form": "tāfta"
+      },
+      {
+        "language": "Old French",
+        "form": "taffetas"
+      },
+      {
+        "language": "English",
+        "form": "taffeta"
+      }
+    ],
+    "fact": "A crisp silk named after the Persian word for \"woven\"."
+  },
+  {
+    "slug": "jasmine",
+    "word": "jasmine",
+    "origin": "Persian",
+    "root": "yāsaman",
+    "rootMeaning": "jasmine flower",
+    "category": "nature",
+    "firstRecorded": "1560s",
+    "path": [
+      {
+        "language": "Persian",
+        "form": "yāsaman"
+      },
+      {
+        "language": "Arabic",
+        "form": "yāsamīn"
+      },
+      {
+        "language": "French",
+        "form": "jasmin"
+      },
+      {
+        "language": "English",
+        "form": "jasmine"
+      }
+    ],
+    "fact": "Jasmine is also a common girls' name in Persian, Yasaman."
+  },
+  {
+    "slug": "tulip",
+    "word": "tulip",
+    "origin": "Persian",
+    "root": "dulband",
+    "rootMeaning": "turban",
+    "category": "nature",
+    "firstRecorded": "1570s",
+    "path": [
+      {
+        "language": "Persian",
+        "form": "dulband"
+      },
+      {
+        "language": "Turkish",
+        "form": "tülbent"
+      },
+      {
+        "language": "Latin",
+        "form": "tulipa"
+      },
+      {
+        "language": "English",
+        "form": "tulip"
+      }
+    ],
+    "fact": "Europeans thought the flower looked like a turban."
+  },
+  {
+    "slug": "checkmate",
+    "word": "checkmate",
+    "origin": "Persian",
+    "root": "shāh māt",
+    "rootMeaning": "the king is helpless",
+    "category": "games",
+    "firstRecorded": "1300s",
+    "path": [
+      {
+        "language": "Persian",
+        "form": "shāh māt"
+      },
+      {
+        "language": "Arabic",
+        "form": "shāh māt"
+      },
+      {
+        "language": "Old French",
+        "form": "eschec mat"
+      },
+      {
+        "language": "English",
+        "form": "checkmate"
+      }
+    ],
+    "fact": "\"Chess\", \"check\" and even a bank \"cheque\" all trace back to Persian shāh, king."
+  },
+  {
+    "slug": "algebra",
+    "word": "algebra",
+    "origin": "Arabic",
+    "root": "al-jabr",
+    "rootMeaning": "reunion of broken parts",
+    "category": "science",
+    "firstRecorded": "1550s",
+    "path": [
+      {
+        "language": "Arabic",
+        "form": "al-jabr"
+      },
+      {
+        "language": "Medieval Latin",
+        "form": "algebra"
+      },
+      {
+        "language": "English",
+        "form": "algebra"
+      }
+    ],
+    "fact": "It comes from the title of a 9th-century book by the Baghdad scholar al-Khwārizmī."
+  },
+  {
+    "slug": "algorithm",
+    "word": "algorithm",
+    "origin": "Arabic",
+    "root": "al-Khwārizmī",
+    "rootMeaning": "\"the man from Khwarazm\"",
+    "category": "science",
+    "firstRecorded": "1690s",
+    "path": [
+      {
+        "language": "Arabic",
+        "form": "al-Khwārizmī"
+      },
+      {
+        "language": "Medieval Latin",
+        "form": "algorismus"
+      },
+      {
+        "language": "English",
+        "form": "algorithm"
+      }
+    ],
+    "fact": "Every search engine runs on a word that started as the name of a Persian mathematician from Khwarazm in Central Asia."
+  },
+  {
+    "slug": "zero",
+    "word": "zero",
+    "origin": "Arabic",
+    "root": "ṣifr",
+    "rootMeaning": "empty",
+    "category": "science",
+    "firstRecorded": "c.1600",
+    "path": [
+      {
+        "language": "Arabic",
+        "form": "ṣifr"
+      },
+      {
+        "language": "Medieval Latin",
+        "form": "zephirum"
+      },
+      {
+        "language": "Italian",
+        "form": "zero"
+      },
+      {
+        "language": "French",
+        "form": "zéro"
+      },
+      {
+        "language": "English",
+        "form": "zero"
+      }
+    ],
+    "fact": "Ṣifr translated the Sanskrit śūnya, \"empty\". The same Arabic word also gave English \"cipher\"."
+  },
+  {
+    "slug": "alcohol",
+    "word": "alcohol",
+    "origin": "Arabic",
+    "root": "al-kuḥl",
+    "rootMeaning": "fine powder (kohl)",
+    "category": "science",
+    "firstRecorded": "1540s",
+    "path": [
+      {
+        "language": "Arabic",
+        "form": "al-kuḥl"
+      },
+      {
+        "language": "Medieval Latin",
+        "form": "alcohol"
+      },
+      {
+        "language": "English",
+        "form": "alcohol"
+      }
+    ],
+    "fact": "It meant a fine powder first, then any \"essence\", and then the essence of wine."
+  },
+  {
+    "slug": "magazine",
+    "word": "magazine",
+    "origin": "Arabic",
+    "root": "makhāzin",
+    "rootMeaning": "storehouses",
+    "category": "travel",
+    "firstRecorded": "1580s",
+    "path": [
+      {
+        "language": "Arabic",
+        "form": "makhāzin"
+      },
+      {
+        "language": "Italian",
+        "form": "magazzino"
+      },
+      {
+        "language": "French",
+        "form": "magasin"
+      },
+      {
+        "language": "English",
+        "form": "magazine"
+      }
+    ],
+    "fact": "A magazine was a storehouse first; a \"storehouse of articles\" became a periodical in 1731."
+  },
+  {
+    "slug": "cotton",
+    "word": "cotton",
+    "origin": "Arabic",
+    "root": "quṭn",
+    "rootMeaning": "cotton",
+    "category": "home",
+    "firstRecorded": "c.1300",
+    "path": [
+      {
+        "language": "Arabic",
+        "form": "quṭn"
+      },
+      {
+        "language": "Old French",
+        "form": "coton"
+      },
+      {
+        "language": "English",
+        "form": "cotton"
+      }
+    ],
+    "fact": "Arab merchants traded cotton grown from India to Spain."
+  },
+  {
+    "slug": "giraffe",
+    "word": "giraffe",
+    "origin": "Arabic",
+    "root": "zarāfa",
+    "rootMeaning": "giraffe",
+    "category": "nature",
+    "firstRecorded": "1590s",
+    "path": [
+      {
+        "language": "Arabic",
+        "form": "zarāfa"
+      },
+      {
+        "language": "Italian",
+        "form": "giraffa"
+      },
+      {
+        "language": "English",
+        "form": "giraffe"
+      }
+    ],
+    "fact": "Before this word arrived, English sometimes called the animal a \"camelopard\"."
+  },
+  {
+    "slug": "safari",
+    "word": "safari",
+    "origin": "Arabic",
+    "root": "safar",
+    "rootMeaning": "journey",
+    "category": "travel",
+    "firstRecorded": "1890s",
+    "path": [
+      {
+        "language": "Arabic",
+        "form": "safar"
+      },
+      {
+        "language": "Swahili",
+        "form": "safari"
+      },
+      {
+        "language": "English",
+        "form": "safari"
+      }
+    ],
+    "fact": "In Swahili, safari means any journey, not only one to see wildlife."
+  },
+  {
+    "slug": "shampoo",
+    "word": "shampoo",
+    "origin": "Hindi",
+    "root": "chāmpo",
+    "rootMeaning": "press! knead!",
+    "category": "home",
+    "firstRecorded": "1760s",
+    "path": [
+      {
+        "language": "Hindi",
+        "form": "chāmpo"
+      },
+      {
+        "language": "English",
+        "form": "shampoo"
+      }
+    ],
+    "fact": "At first it meant a massage. Washing hair came later, in the 1860s."
+  },
+  {
+    "slug": "jungle",
+    "word": "jungle",
+    "origin": "Sanskrit",
+    "root": "jaṅgala",
+    "rootMeaning": "dry, uncultivated land",
+    "category": "nature",
+    "firstRecorded": "1770s",
+    "path": [
+      {
+        "language": "Sanskrit",
+        "form": "jaṅgala"
+      },
+      {
+        "language": "Hindi",
+        "form": "jangal"
+      },
+      {
+        "language": "English",
+        "form": "jungle"
+      }
+    ],
+    "fact": "It once meant dry wasteland, which is almost the opposite of a rainforest."
+  },
+  {
+    "slug": "bungalow",
+    "word": "bungalow",
+    "origin": "Hindi",
+    "root": "baṅglā",
+    "rootMeaning": "\"in the Bengal style\"",
+    "category": "home",
+    "firstRecorded": "1670s",
+    "path": [
+      {
+        "language": "Hindi",
+        "form": "baṅglā"
+      },
+      {
+        "language": "English",
+        "form": "bungalow"
+      }
+    ],
+    "fact": "It was named after the single-storey thatched houses of Bengal."
+  },
+  {
+    "slug": "cheetah",
+    "word": "cheetah",
+    "origin": "Sanskrit",
+    "root": "citraka",
+    "rootMeaning": "speckled",
+    "category": "nature",
+    "firstRecorded": "1700s",
+    "path": [
+      {
+        "language": "Sanskrit",
+        "form": "citraka"
+      },
+      {
+        "language": "Hindi",
+        "form": "cītā"
+      },
+      {
+        "language": "English",
+        "form": "cheetah"
+      }
+    ],
+    "fact": "The fastest land animal is named after its spots."
+  },
+  {
+    "slug": "dinghy",
+    "word": "dinghy",
+    "origin": "Hindi",
+    "root": "ḍiṅgī",
+    "rootMeaning": "small boat",
+    "category": "travel",
+    "firstRecorded": "1810s",
+    "path": [
+      {
+        "language": "Hindi",
+        "form": "ḍiṅgī"
+      },
+      {
+        "language": "English",
+        "form": "dinghy"
+      }
+    ],
+    "fact": "The h was added in English to keep the g hard."
+  },
+  {
+    "slug": "catamaran",
+    "word": "catamaran",
+    "origin": "Tamil",
+    "root": "kaṭṭumaram",
+    "rootMeaning": "tied wood",
+    "category": "travel",
+    "firstRecorded": "1670s",
+    "path": [
+      {
+        "language": "Tamil",
+        "form": "kaṭṭumaram"
+      },
+      {
+        "language": "English",
+        "form": "catamaran"
+      }
+    ],
+    "fact": "The first catamarans were logs lashed together by fishermen on India's southeast coast."
+  },
+  {
+    "slug": "tycoon",
+    "word": "tycoon",
+    "origin": "Japanese",
+    "root": "taikun",
+    "rootMeaning": "great lord",
+    "category": "people",
+    "firstRecorded": "1850s",
+    "path": [
+      {
+        "language": "Japanese",
+        "form": "taikun"
+      },
+      {
+        "language": "English",
+        "form": "tycoon"
+      }
+    ],
+    "fact": "Foreign diplomats used it as a title for the Japanese shogun."
+  },
+  {
+    "slug": "emoji",
+    "word": "emoji",
+    "origin": "Japanese",
+    "root": "e-moji",
+    "rootMeaning": "picture + character",
+    "category": "fun",
+    "firstRecorded": "1990s",
+    "path": [
+      {
+        "language": "Japanese",
+        "form": "e-moji"
+      },
+      {
+        "language": "English",
+        "form": "emoji"
+      }
+    ],
+    "fact": "It has nothing to do with \"emotion\"; the similar sound is a coincidence."
+  },
+  {
+    "slug": "karaoke",
+    "word": "karaoke",
+    "origin": "Japanese",
+    "root": "kara-ōke",
+    "rootMeaning": "empty orchestra",
+    "category": "fun",
+    "firstRecorded": "1970s",
+    "path": [
+      {
+        "language": "Japanese",
+        "form": "kara-ōke"
+      },
+      {
+        "language": "English",
+        "form": "karaoke"
+      }
+    ],
+    "fact": "Ōke is short for ōkesutora, a Japanese borrowing of the English \"orchestra\"."
+  },
+  {
+    "slug": "tsunami",
+    "word": "tsunami",
+    "origin": "Japanese",
+    "root": "tsu-nami",
+    "rootMeaning": "harbour wave",
+    "category": "nature",
+    "firstRecorded": "1890s",
+    "path": [
+      {
+        "language": "Japanese",
+        "form": "tsu-nami"
+      },
+      {
+        "language": "English",
+        "form": "tsunami"
+      }
+    ],
+    "fact": "Fishermen came home to wrecked harbours after waves they never noticed out at sea."
+  },
+  {
+    "slug": "kowtow",
+    "word": "kowtow",
+    "origin": "Mandarin Chinese",
+    "root": "kòutóu",
+    "rootMeaning": "knock the head",
+    "category": "people",
+    "firstRecorded": "1800s",
+    "path": [
+      {
+        "language": "Mandarin Chinese",
+        "form": "kòutóu"
+      },
+      {
+        "language": "English",
+        "form": "kowtow"
+      }
+    ],
+    "fact": "It was a formal bow in imperial China. In English it now means acting too humble."
+  },
+  {
+    "slug": "coyote",
+    "word": "coyote",
+    "origin": "Nahuatl",
+    "root": "coyōtl",
+    "rootMeaning": "coyote",
+    "category": "nature",
+    "firstRecorded": "1820s",
+    "path": [
+      {
+        "language": "Nahuatl",
+        "form": "coyōtl"
+      },
+      {
+        "language": "Mexican Spanish",
+        "form": "coyote"
+      },
+      {
+        "language": "English",
+        "form": "coyote"
+      }
+    ],
+    "fact": "Nahuatl also gave English \"ocelot\", \"chili\" and \"guacamole\"."
+  },
+  {
+    "slug": "hurricane",
+    "word": "hurricane",
+    "origin": "Taíno",
+    "root": "hurakán",
+    "rootMeaning": "great storm",
+    "category": "nature",
+    "firstRecorded": "1550s",
+    "path": [
+      {
+        "language": "Taíno",
+        "form": "hurakán"
+      },
+      {
+        "language": "Spanish",
+        "form": "huracán"
+      },
+      {
+        "language": "English",
+        "form": "hurricane"
+      }
+    ],
+    "fact": "English writers spelt it dozens of ways, including \"furacane\" and \"herycano\"."
+  },
+  {
+    "slug": "hammock",
+    "word": "hammock",
+    "origin": "Taíno",
+    "root": "hamaka",
+    "rootMeaning": "hanging bed",
+    "category": "home",
+    "firstRecorded": "1550s",
+    "path": [
+      {
+        "language": "Taíno",
+        "form": "hamaka"
+      },
+      {
+        "language": "Spanish",
+        "form": "hamaca"
+      },
+      {
+        "language": "English",
+        "form": "hammock"
+      }
+    ],
+    "fact": "Columbus wrote about the hamacas he saw in the Caribbean."
+  },
+  {
+    "slug": "canoe",
+    "word": "canoe",
+    "origin": "Taíno",
+    "root": "kanoa",
+    "rootMeaning": "dugout boat",
+    "category": "travel",
+    "firstRecorded": "1550s",
+    "path": [
+      {
+        "language": "Taíno",
+        "form": "kanoa"
+      },
+      {
+        "language": "Spanish",
+        "form": "canoa"
+      },
+      {
+        "language": "English",
+        "form": "canoe"
+      }
+    ],
+    "fact": "One of the first words Europeans borrowed from the Americas."
+  },
+  {
+    "slug": "llama",
+    "word": "llama",
+    "origin": "Quechua",
+    "root": "llama",
+    "rootMeaning": "llama",
+    "category": "nature",
+    "firstRecorded": "c.1600",
+    "path": [
+      {
+        "language": "Quechua",
+        "form": "llama"
+      },
+      {
+        "language": "Spanish",
+        "form": "llama"
+      },
+      {
+        "language": "English",
+        "form": "llama"
+      }
+    ],
+    "fact": "The double l is said like the y in \"yes\" in Spanish, but English speakers say an L."
+  },
+  {
+    "slug": "puma",
+    "word": "puma",
+    "origin": "Quechua",
+    "root": "puma",
+    "rootMeaning": "mountain lion",
+    "category": "nature",
+    "firstRecorded": "1770s",
+    "path": [
+      {
+        "language": "Quechua",
+        "form": "puma"
+      },
+      {
+        "language": "Spanish",
+        "form": "puma"
+      },
+      {
+        "language": "English",
+        "form": "puma"
+      }
+    ],
+    "fact": "The same animal is also called a cougar, panther or mountain lion."
+  },
+  {
+    "slug": "quinine",
+    "word": "quinine",
+    "origin": "Quechua",
+    "root": "kina",
+    "rootMeaning": "bark",
+    "category": "science",
+    "firstRecorded": "1820s",
+    "path": [
+      {
+        "language": "Quechua",
+        "form": "kina"
+      },
+      {
+        "language": "Spanish",
+        "form": "quina"
+      },
+      {
+        "language": "French",
+        "form": "quinine"
+      },
+      {
+        "language": "English",
+        "form": "quinine"
+      }
+    ],
+    "fact": "It comes from cinchona bark, which was used to treat malaria. It is also what makes tonic water bitter."
+  },
+  {
+    "slug": "window",
+    "word": "window",
+    "origin": "Old Norse",
+    "root": "vindauga",
+    "rootMeaning": "wind-eye",
+    "category": "home",
+    "firstRecorded": "c.1200",
+    "path": [
+      {
+        "language": "Old Norse",
+        "form": "vindauga"
+      },
+      {
+        "language": "English",
+        "form": "window"
+      }
+    ],
+    "fact": "Early windows had no glass. They were holes that let in wind and light."
+  },
+  {
+    "slug": "sky",
+    "word": "sky",
+    "origin": "Old Norse",
+    "root": "ský",
+    "rootMeaning": "cloud",
+    "category": "nature",
+    "firstRecorded": "c.1200",
+    "path": [
+      {
+        "language": "Old Norse",
+        "form": "ský"
+      },
+      {
+        "language": "English",
+        "form": "sky"
+      }
+    ],
+    "fact": "English used \"heaven\" for the sky until the Norse word took over."
+  },
+  {
+    "slug": "egg",
+    "word": "egg",
+    "origin": "Old Norse",
+    "root": "egg",
+    "rootMeaning": "egg",
+    "category": "food",
+    "firstRecorded": "1300s",
+    "path": [
+      {
+        "language": "Old Norse",
+        "form": "egg"
+      },
+      {
+        "language": "English",
+        "form": "egg"
+      }
+    ],
+    "fact": "Printer William Caxton grumbled in 1490 that some English people said \"egges\" and others said \"eyren\"."
+  },
+  {
+    "slug": "berserk",
+    "word": "berserk",
+    "origin": "Old Norse",
+    "root": "berserkr",
+    "rootMeaning": "bear-shirt",
+    "category": "people",
+    "firstRecorded": "1820s",
+    "path": [
+      {
+        "language": "Old Norse",
+        "form": "berserkr"
+      },
+      {
+        "language": "English",
+        "form": "berserk"
+      }
+    ],
+    "fact": "Novelist Walter Scott made the word popular in English."
+  },
+  {
+    "slug": "ransack",
+    "word": "ransack",
+    "origin": "Old Norse",
+    "root": "rannsaka",
+    "rootMeaning": "search a house",
+    "category": "people",
+    "firstRecorded": "c.1250",
+    "path": [
+      {
+        "language": "Old Norse",
+        "form": "rannsaka"
+      },
+      {
+        "language": "English",
+        "form": "ransack"
+      }
+    ],
+    "fact": "Rann means house and saka means to seek."
+  },
+  {
+    "slug": "robot",
+    "word": "robot",
+    "origin": "Czech",
+    "root": "robota",
+    "rootMeaning": "forced labour",
+    "category": "science",
+    "firstRecorded": "1920s",
+    "path": [
+      {
+        "language": "Czech",
+        "form": "robota"
+      },
+      {
+        "language": "English",
+        "form": "robot"
+      }
+    ],
+    "fact": "Josef Čapek suggested the word to his brother Karel for the 1920 play R.U.R."
+  },
+  {
+    "slug": "kindergarten",
+    "word": "kindergarten",
+    "origin": "German",
+    "root": "Kindergarten",
+    "rootMeaning": "children's garden",
+    "category": "people",
+    "firstRecorded": "1850s",
+    "path": [
+      {
+        "language": "German",
+        "form": "Kindergarten"
+      },
+      {
+        "language": "English",
+        "form": "kindergarten"
+      }
+    ],
+    "fact": "Friedrich Fröbel coined it in 1840: children, like plants, grow best with care."
+  },
+  {
+    "slug": "hamster",
+    "word": "hamster",
+    "origin": "Old High German",
+    "root": "hamustro",
+    "rootMeaning": "hamster",
+    "category": "nature",
+    "firstRecorded": "1600s",
+    "path": [
+      {
+        "language": "Old High German",
+        "form": "hamustro"
+      },
+      {
+        "language": "German",
+        "form": "Hamster"
+      },
+      {
+        "language": "English",
+        "form": "hamster"
+      }
+    ],
+    "fact": "It may come from an old word meaning \"to hoard\". Hamsters stuff their cheeks with food."
+  },
+  {
+    "slug": "yacht",
+    "word": "yacht",
+    "origin": "Dutch",
+    "root": "jacht",
+    "rootMeaning": "hunting ship",
+    "category": "travel",
+    "firstRecorded": "1550s",
+    "path": [
+      {
+        "language": "Dutch",
+        "form": "jacht"
+      },
+      {
+        "language": "English",
+        "form": "yacht"
+      }
+    ],
+    "fact": "Jachtschip meant a fast \"hunting ship\" built to chase pirates."
+  },
+  {
+    "slug": "boss",
+    "word": "boss",
+    "origin": "Dutch",
+    "root": "baas",
+    "rootMeaning": "master",
+    "category": "people",
+    "firstRecorded": "1640s",
+    "path": [
+      {
+        "language": "Dutch",
+        "form": "baas"
+      },
+      {
+        "language": "English",
+        "form": "boss"
+      }
+    ],
+    "fact": "Americans liked it because it avoided the word \"master\"."
+  },
+  {
+    "slug": "landscape",
+    "word": "landscape",
+    "origin": "Dutch",
+    "root": "landschap",
+    "rootMeaning": "region, tract of land",
+    "category": "nature",
+    "firstRecorded": "1590s",
+    "path": [
+      {
+        "language": "Dutch",
+        "form": "landschap"
+      },
+      {
+        "language": "English",
+        "form": "landscape"
+      }
+    ],
+    "fact": "It started as a painters' term from the Dutch masters."
+  },
+  {
+    "slug": "ukulele",
+    "word": "ukulele",
+    "origin": "Hawaiian",
+    "root": "ʻukulele",
+    "rootMeaning": "jumping flea",
+    "category": "fun",
+    "firstRecorded": "1890s",
+    "path": [
+      {
+        "language": "Hawaiian",
+        "form": "ʻukulele"
+      },
+      {
+        "language": "English",
+        "form": "ukulele"
+      }
+    ],
+    "fact": "Some say it was named after the quick fingers of players."
+  },
+  {
+    "slug": "tattoo",
+    "word": "tattoo",
+    "origin": "Tahitian",
+    "root": "tatau",
+    "rootMeaning": "mark on the skin",
+    "category": "people",
+    "firstRecorded": "1760s",
+    "path": [
+      {
+        "language": "Tahitian",
+        "form": "tatau"
+      },
+      {
+        "language": "English",
+        "form": "tattoo"
+      }
+    ],
+    "fact": "Captain Cook's 1769 journal is the first English record of it."
+  },
+  {
+    "slug": "taboo",
+    "word": "taboo",
+    "origin": "Tongan",
+    "root": "tapu",
+    "rootMeaning": "forbidden, set apart",
+    "category": "people",
+    "firstRecorded": "1770s",
+    "path": [
+      {
+        "language": "Tongan",
+        "form": "tapu"
+      },
+      {
+        "language": "English",
+        "form": "taboo"
+      }
+    ],
+    "fact": "Cook brought it back from Tonga, and it spread through European languages."
+  },
+  {
+    "slug": "amok",
+    "word": "amok",
+    "origin": "Malay",
+    "root": "amuk",
+    "rootMeaning": "frenzied",
+    "category": "people",
+    "firstRecorded": "1660s",
+    "path": [
+      {
+        "language": "Malay",
+        "form": "amuk"
+      },
+      {
+        "language": "Portuguese",
+        "form": "amouco"
+      },
+      {
+        "language": "English",
+        "form": "amok"
+      }
+    ],
+    "fact": "\"Running amok\" goes back to Portuguese sailors' reports."
+  },
+  {
+    "slug": "orangutan",
+    "word": "orangutan",
+    "origin": "Malay",
+    "root": "orang hutan",
+    "rootMeaning": "person of the forest",
+    "category": "nature",
+    "firstRecorded": "1690s",
+    "path": [
+      {
+        "language": "Malay",
+        "form": "orang hutan"
+      },
+      {
+        "language": "English",
+        "form": "orangutan"
+      }
+    ],
+    "fact": "Orang means person and hutan means forest."
+  },
+  {
+    "slug": "sauna",
+    "word": "sauna",
+    "origin": "Finnish",
+    "root": "sauna",
+    "rootMeaning": "bathhouse",
+    "category": "home",
+    "firstRecorded": "1880s",
+    "path": [
+      {
+        "language": "Finnish",
+        "form": "sauna"
+      },
+      {
+        "language": "English",
+        "form": "sauna"
+      }
+    ],
+    "fact": "It is the best-known Finnish word in English. Finland has millions of saunas."
+  },
+  {
+    "slug": "avalanche",
+    "word": "avalanche",
+    "origin": "Savoyard French",
+    "root": "lavanche",
+    "rootMeaning": "descent of snow",
+    "category": "nature",
+    "firstRecorded": "1770s",
+    "path": [
+      {
+        "language": "Savoyard French",
+        "form": "lavanche"
+      },
+      {
+        "language": "French",
+        "form": "avalanche"
+      },
+      {
+        "language": "English",
+        "form": "avalanche"
+      }
+    ],
+    "fact": "It was reshaped under the influence of French avaler, \"to go down\"."
+  },
+  {
+    "slug": "denim",
+    "word": "denim",
+    "origin": "French",
+    "root": "serge de Nîmes",
+    "rootMeaning": "fabric from Nîmes",
+    "category": "home",
+    "firstRecorded": "1690s",
+    "path": [
+      {
+        "language": "French",
+        "form": "serge de Nîmes"
+      },
+      {
+        "language": "English",
+        "form": "denim"
+      }
+    ],
+    "fact": "\"De Nîmes\" turned into \"denim\". Jeans are named after Genoa (Gênes in French)."
+  },
+  {
+    "slug": "disaster",
+    "word": "disaster",
+    "origin": "Italian",
+    "root": "disastro",
+    "rootMeaning": "ill-starred",
+    "category": "people",
+    "firstRecorded": "1590s",
+    "path": [
+      {
+        "language": "Italian",
+        "form": "disastro"
+      },
+      {
+        "language": "French",
+        "form": "désastre"
+      },
+      {
+        "language": "English",
+        "form": "disaster"
+      }
+    ],
+    "fact": "Dis- (bad) + astro (star): a disaster was literally bad luck written in the stars."
+  },
+  {
+    "slug": "turquoise",
+    "word": "turquoise",
+    "origin": "Old French",
+    "root": "turqueise",
+    "rootMeaning": "Turkish stone",
+    "category": "nature",
+    "firstRecorded": "late 1300s",
+    "path": [
+      {
+        "language": "Old French",
+        "form": "turqueise"
+      },
+      {
+        "language": "English",
+        "form": "turquoise"
+      }
+    ],
+    "fact": "The stone was mined in Persia and reached Europe through Turkish lands."
+  },
+  {
+    "slug": "salary",
+    "word": "salary",
+    "origin": "Latin",
+    "root": "salarium",
+    "rootMeaning": "connected with salt",
+    "category": "people",
+    "firstRecorded": "c.1300",
+    "path": [
+      {
+        "language": "Latin",
+        "form": "salarium"
+      },
+      {
+        "language": "Anglo-French",
+        "form": "salarie"
+      },
+      {
+        "language": "English",
+        "form": "salary"
+      }
+    ],
+    "fact": "The popular story that Roman soldiers were paid in salt is not proven."
+  },
+  {
+    "slug": "muscle",
+    "word": "muscle",
+    "origin": "Latin",
+    "root": "musculus",
+    "rootMeaning": "little mouse",
+    "category": "science",
+    "firstRecorded": "late 1300s",
+    "path": [
+      {
+        "language": "Latin",
+        "form": "musculus"
+      },
+      {
+        "language": "French",
+        "form": "muscle"
+      },
+      {
+        "language": "English",
+        "form": "muscle"
+      }
+    ],
+    "fact": "Romans thought a flexing muscle looked like a mouse moving under the skin."
+  },
+  {
+    "slug": "nostalgia",
+    "word": "nostalgia",
+    "origin": "Greek",
+    "root": "nostos + algos",
+    "rootMeaning": "homecoming + pain",
+    "category": "people",
+    "firstRecorded": "1770s",
+    "path": [
+      {
+        "language": "Greek",
+        "form": "nostos + algos"
+      },
+      {
+        "language": "Modern Latin",
+        "form": "nostalgia"
+      },
+      {
+        "language": "English",
+        "form": "nostalgia"
+      }
+    ],
+    "fact": "A Swiss medical student coined it in 1688 as a medical name for homesickness."
+  },
+  {
+    "slug": "planet",
+    "word": "planet",
+    "origin": "Greek",
+    "root": "planḗtēs",
+    "rootMeaning": "wanderer",
+    "category": "science",
+    "firstRecorded": "c.1300",
+    "path": [
+      {
+        "language": "Greek",
+        "form": "planḗtēs"
+      },
+      {
+        "language": "Latin",
+        "form": "planeta"
+      },
+      {
+        "language": "Old French",
+        "form": "planete"
+      },
+      {
+        "language": "English",
+        "form": "planet"
+      }
+    ],
+    "fact": "Ancient sky watchers saw these \"stars\" wander against the fixed ones."
+  },
+  {
+    "slug": "galaxy",
+    "word": "galaxy",
+    "origin": "Greek",
+    "root": "galaxías",
+    "rootMeaning": "milky (circle)",
+    "category": "science",
+    "firstRecorded": "late 1300s",
+    "path": [
+      {
+        "language": "Greek",
+        "form": "galaxías"
+      },
+      {
+        "language": "Latin",
+        "form": "galaxias"
+      },
+      {
+        "language": "Old French",
+        "form": "galaxie"
+      },
+      {
+        "language": "English",
+        "form": "galaxy"
+      }
+    ],
+    "fact": "Galaxy and \"Milky Way\" are two names for the same thing."
+  }
+]
