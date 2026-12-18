@@ -1,6 +1,22 @@
 import * as core from "./core.js";
 import * as data from "./data.js";
 
+/* ---------- Free vs Pro ----------
+ * Free: atlas browsing and search, word of the day, 22 of 85 word journeys (~26%), Languages overview.
+ * Pro (license key): the other 63 journeys, live definitions, origin quiz, passport stamps and progress.
+ */
+const FREE_WORDS = [
+  "coffee", "sugar", "orange", "chocolate", "tea", "tomato", "pajamas", "khaki", "checkmate",
+  "algebra", "algorithm", "zero", "jungle", "shampoo", "emoji", "tycoon", "hurricane", "canoe",
+  "robot", "yacht", "tattoo", "salary"
+];
+const gate = window.ClayFolksGate;
+let pro = null;
+let dailySlug = null;
+function isPro() { return !!(pro && pro.isUnlocked()); }
+function isFreeWord(slug) { return isPro() || FREE_WORDS.indexOf(slug) !== -1 || slug === dailySlug; }
+function unlock(feature) { if (pro) pro.requirePro(feature); }
+
 const view = document.getElementById("view");
 const modeBadge = document.getElementById("mode");
 const VISITED_KEY = "roots.visited";
@@ -35,8 +51,10 @@ function setNav(name) {
 }
 
 function card(w, visited) {
-  return '<a class="card" href="#/word/' + esc(w.slug) + '">' +
-    (visited.has(w.slug) ? '<span class="stamp">visited</span>' : "") +
+  const locked = !isFreeWord(w.slug);
+  return '<a class="card' + (locked ? " cf-locked-item" : "") + '" href="#/word/' + esc(w.slug) + '"' +
+    (locked ? ' data-cf-locked="1" data-cf-feature="This word journey"' : "") + ">" +
+    (locked ? gate.pill : (isPro() && visited.has(w.slug) ? '<span class="stamp">visited</span>' : "")) +
     '<span class="origin"><i class="dot" style="background:' + esc(colorOf(w.origin)) + '"></i>' + esc(w.origin) + "</span>" +
     "<h3>" + esc(w.word) + "</h3>" +
     "<p><em>" + esc(w.root) + "</em> · “" + esc(w.rootMeaning) + "”</p></a>";
@@ -67,8 +85,11 @@ async function renderAtlas(query) {
       "<h1>Every word carries a passport.</h1>" +
       "<p>" + state.words.length + " everyday English words, traced back through the " + origins.length +
       " languages that first carried them. Coffee passed through Turkish and Italian, and checkmate started as Persian.</p>" +
-      '<div class="passport"><span>Passport stamps</span><div class="meter"><i style="width:' + pct + '%"></i></div><b>' +
-      visited.size + "/" + state.words.length + "</b></div>" +
+      (isPro()
+        ? '<div class="passport"><span>Passport stamps</span><div class="meter"><i style="width:' + pct + '%"></i></div><b>' +
+          visited.size + "/" + state.words.length + "</b></div>"
+        : '<div class="passport cf-passport-locked" data-cf-locked="1" data-cf-feature="Passport stamps and progress" role="button" tabindex="0" title="Passport stamps are a Pro feature"><span>Passport stamps</span>' +
+          gate.pill + "</div>") +
     "</div>" +
     '<a class="today" href="#/word/' + esc(t.slug) + '"><small>Word of the day · ' + esc(today.date) + "</small>" +
       "<strong>" + esc(t.word) + "</strong><span>from " + esc(t.origin) + " <em>" + esc(t.root) + "</em>, “" + esc(t.rootMeaning) + "”</span>" +
@@ -114,7 +135,8 @@ async function renderWord(slug) {
     view.innerHTML = '<a class="back" href="#/">← Back to the atlas</a><div class="empty">That word is not in the atlas yet.</div>';
     return;
   }
-  markVisited(w.slug);
+  const locked = !isFreeWord(w.slug);
+  if (!locked && isPro()) markVisited(w.slug);
   const related = core.relatedWords(state.words, w, 4);
   const visited = readVisited();
   const idx = state.words.findIndex(function (x) { return x.slug === w.slug; });
@@ -127,16 +149,26 @@ async function renderWord(slug) {
     '<p class="from">from <b>' + esc(w.origin) + "</b> <em>" + esc(w.root) + "</em>, “" + esc(w.rootMeaning) + "”</p></header>" +
     '<div class="badges"><span class="badge cat">' + esc(w.category) + '</span><span class="badge">First recorded in English: ' +
       esc(w.firstRecorded) + '</span><span class="badge">' + (w.path.length - 1) + " hops</span></div>" +
-    "<h2>The journey</h2>" +
-    '<ol class="journey">' + w.path.map(function (p) {
-      return '<li><div class="step" style="--c:' + esc(colorOf(p.language)) + '"><small>' + esc(p.language) + "</small><span>" + esc(p.form) + "</span></div></li>";
-    }).join("") + "</ol>" +
-    '<div class="panels"><section class="panel"><h2>Did you know?</h2><p>' + esc(w.fact) + "</p></section>" +
-    '<section class="panel" id="def"><h2>Meaning today</h2><p class="muted">Looking it up in the Free Dictionary API…</p></section></div>' +
+    (locked
+      ? "<h2>The journey " + gate.pill + "</h2>" +
+        gate.panel("This word journey is part of Pro", "Free includes " + FREE_WORDS.length + " of " + state.words.length +
+          " word journeys plus the word of the day. Unlock Pro to follow all " + state.words.length + " journeys.")
+      : "<h2>The journey</h2>" +
+        '<ol class="journey">' + w.path.map(function (p) {
+          return '<li><div class="step" style="--c:' + esc(colorOf(p.language)) + '"><small>' + esc(p.language) + "</small><span>" + esc(p.form) + "</span></div></li>";
+        }).join("") + "</ol>") +
+    '<div class="panels">' +
+    (locked ? "" : '<section class="panel"><h2>Did you know?</h2><p>' + esc(w.fact) + "</p></section>") +
+    (isPro()
+      ? '<section class="panel" id="def"><h2>Meaning today</h2><p class="muted">Looking it up in the Free Dictionary API…</p></section>'
+      : '<section class="panel" id="def" data-cf-locked="1" data-cf-feature="Live definitions"><h2>Meaning today ' + gate.pill +
+        '</h2><p class="muted">Live definitions from the dictionary API are a Pro feature. <button type="button" class="btn ghost" data-cf-locked="1" data-cf-feature="Live definitions">Unlock Pro</button></p></section>') +
+    "</div>" +
     (related.length ? "<h2>More from " + esc(w.origin) + '</h2><div class="grid">' + related.map(function (r) { return card(r, visited); }).join("") + "</div>" : "") +
     '<p style="margin-top:28px"><a class="btn" href="#/word/' + esc(next.slug) + '">Next word: ' + esc(next.word) + " →</a></p>";
 
   const box = document.getElementById("def");
+  if (!isPro()) return;
   try {
     const d = await data.definition(w.word);
     if (!box.isConnected) return;
@@ -152,6 +184,12 @@ async function renderWord(slug) {
 /* ---------- Quiz ---------- */
 async function renderQuiz() {
   setNav("quiz");
+  if (!isPro()) {
+    view.innerHTML = '<section class="quiz"><h1>Origin quiz ' + gate.pill + "</h1>" +
+      gate.panel("The origin quiz is part of Pro", "10 rounds with streaks, ranks and a saved personal best. Unlock Pro to play.") +
+      '<p style="text-align:center"><a class="btn ghost" href="#/">Explore the free atlas</a></p></section>';
+    return;
+  }
   if (!state.quiz || state.quiz.done) {
     const q = await data.quiz(10);
     state.quiz = { questions: q.questions, answers: [], index: 0, done: false };
@@ -256,7 +294,31 @@ async function route() {
   window.scrollTo(0, 0);
 }
 
+function decorateNav() {
+  const q = document.querySelector('[data-nav="quiz"]');
+  if (q && gate) gate.markTab(q, !isPro());
+}
+
 async function start() {
+  if (window.ClayFolksPro && window.ClayFolksProConfig) {
+    const cfg = window.ClayFolksProConfig;
+    pro = window.ClayFolksPro.init({
+      app: cfg.slug, buyAppUrl: cfg.buyAppUrl, buyAllUrl: cfg.buyAllUrl,
+      freeLabel: "Free · 22 of 85 journeys",
+      onChange: function () { decorateNav(); route(); }
+    });
+  }
+  document.addEventListener("click", function (e) {
+    const el = e.target.closest && e.target.closest("[data-cf-locked]");
+    const nav = e.target.closest && e.target.closest('[data-nav="quiz"]');
+    if (el && !isPro()) { e.preventDefault(); e.stopPropagation(); unlock(el.getAttribute("data-cf-feature") || "This"); return; }
+    if (nav && !isPro()) { e.preventDefault(); unlock("The origin quiz"); }
+  }, true);
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Enter" && e.key !== " ") return;
+    const el = e.target.closest && e.target.closest('[data-cf-locked][role="button"]');
+    if (el && !isPro()) { e.preventDefault(); unlock(el.getAttribute("data-cf-feature") || "This"); }
+  });
   const mode = await data.detectMode();
   modeBadge.textContent = mode === "api" ? "● Live REST API" : "● Offline JSON";
   modeBadge.className = "mode " + mode;
@@ -264,6 +326,8 @@ async function start() {
   state.words = results[0];
   state.languages = results[1];
   state.languages.forEach(function (l) { state.colors[l.name] = l.color; });
+  try { const d = await data.daily(); dailySlug = d && d.word ? d.word.slug : null; } catch (e) { dailySlug = null; }
+  decorateNav();
   window.addEventListener("hashchange", route);
   await route();
 }

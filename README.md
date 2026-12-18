@@ -6,6 +6,30 @@
 
 ![Atlas home](docs/screenshots/atlas.png)
 
+## Free vs. Pro
+
+The web app is free for its core features (about 26% of the features). A one-time license key unlocks the rest.
+
+**Free for everyone:**
+
+- Browse and search the full atlas of 85 words, with origin and category filters
+- Word of the day
+- Full journeys for 22 of the 85 words, plus the word of the day
+- Languages tab overview
+
+**Pro unlocks:**
+
+- The other 63 word journeys, with the full route and "did you know?" fact
+- Live definitions from the dictionary API
+- Origin quiz with streaks, ranks and personal best
+- Passport stamps and progress
+
+- [$4.99 App Pro License](https://payhip.com/b/bJuc2)
+- [$19.99 ClayFolks All-Access Pass (All 12 Apps)](https://payhip.com/b/DQT94)
+
+To activate, click **Unlock Pro** in the app and paste the license key from your Payhip download PDF.
+The key is checked on your device, and Pro stays unlocked in that browser until you click **Clear / Lock**.
+
 ## Features
 
 - **The atlas.** 85 words from 29 origin languages (Persian, Arabic, Sanskrit, Nahuatl, Taíno, Old Norse, Japanese, Quechua and more). You can search by word, root, meaning or any language along the way, and filter by origin or category.
