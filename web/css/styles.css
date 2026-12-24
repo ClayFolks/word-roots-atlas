@@ -231,3 +231,5 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.15; margin: 0 0 .4em; }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 .kbd-hint { font-size: .78rem; color: var(--muted); margin-top: 4px; }
 .kbd-hint kbd { padding: 1px 6px; border: 1px solid var(--line); border-radius: 5px; background: var(--paper-2); font-size: .75rem; }
+.topbar nav { display: flex; flex-wrap: wrap; gap: 6px; }
+body { overflow-x: clip; }
