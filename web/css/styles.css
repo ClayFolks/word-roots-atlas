@@ -164,3 +164,70 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.15; margin: 0 0 .4em; }
   .mode { margin-left: auto; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* ---------- v2 Visual & Functional Upgrades ---------- */
+:root[data-theme="light"] {
+  --paper: #f7f1e6; --paper-2: #efe6d4; --card: #fffdf8; --ink: #1d2433;
+  --muted: #5e6475; --line: #e2d6bf; --accent: #1f3a5f; --accent-2: #c2410c;
+  --shadow: 0 1px 2px rgba(29, 36, 51, .06), 0 10px 28px rgba(29, 36, 51, .08);
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --paper: #0f131c; --paper-2: #171d2b; --card: #1c2436; --ink: #f0ebe0;
+  --muted: #9fa8bc; --line: #2b354b; --accent: #8fb8eb; --accent-2: #f59e5b;
+  --shadow: 0 2px 6px rgba(0, 0, 0, .35), 0 14px 32px rgba(0, 0, 0, .35);
+  color-scheme: dark;
+}
+:root[data-theme="dark"] .btn { color: #0f131c; }
+.topbar { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); position: sticky; top: 0; z-index: 30; }
+.top-actions { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.icon-btn {
+  width: 34px; height: 34px; border-radius: 10px; border: 1px solid var(--line);
+  background: var(--card); color: var(--ink); cursor: pointer; display: grid; place-items: center;
+  font-size: 1rem; transition: transform .15s ease, border-color .15s ease;
+}
+.icon-btn:hover { border-color: var(--accent); transform: scale(1.05); }
+.nav-pill {
+  display: inline-block; min-width: 18px; padding: 1px 6px; border-radius: 999px;
+  background: var(--accent-2); color: #fff; font-size: .72rem; font-weight: 700; margin-left: 4px;
+}
+.card { border-left: 4px solid var(--c, var(--line)); }
+.card-actions { display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding-top: 6px; }
+.star-btn {
+  border: 1px solid var(--line); background: var(--paper-2); color: var(--muted);
+  border-radius: 8px; padding: 4px 9px; font-size: .8rem; cursor: pointer; font-weight: 600;
+  transition: all .15s ease;
+}
+.star-btn:hover { border-color: var(--accent-2); color: var(--accent-2); }
+.star-btn.saved { background: color-mix(in srgb, var(--accent-2) 15%, var(--card)); border-color: var(--accent-2); color: var(--accent-2); }
+.tree-wrap {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 16px; margin: 0 0 26px; box-shadow: var(--shadow); overflow-x: auto;
+}
+.etym-tree { width: 100%; min-width: 500px; height: auto; display: block; }
+.tree-sib { cursor: pointer; transition: opacity .15s ease; }
+.tree-sib:hover { opacity: .82; }
+.word-head-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.fc-wrap { max-width: 640px; margin: 0 auto; }
+.fc-card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 22px;
+  padding: 36px 28px; box-shadow: var(--shadow); text-align: center; cursor: pointer;
+  min-height: 270px; display: flex; flex-direction: column; justify-content: center; gap: 12px;
+  transition: transform .18s ease, border-color .18s ease;
+}
+.fc-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.fc-word { font-family: var(--serif); font-size: clamp(2.4rem, 9vw, 4rem); margin: 0; }
+.fc-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.fc-stats { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; color: var(--muted); font-size: .9rem; }
+.wb-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+.wb-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.family-chips { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 12px; }
+.toast {
+  position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(16px);
+  background: var(--ink); color: var(--paper); padding: 10px 18px; border-radius: 999px;
+  font-size: .88rem; font-weight: 600; opacity: 0; pointer-events: none; z-index: 90;
+  transition: opacity .2s ease, transform .2s ease; box-shadow: 0 10px 28px rgba(0,0,0,.25);
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+.kbd-hint { font-size: .78rem; color: var(--muted); margin-top: 4px; }
+.kbd-hint kbd { padding: 1px 6px; border: 1px solid var(--line); border-radius: 5px; background: var(--paper-2); font-size: .75rem; }

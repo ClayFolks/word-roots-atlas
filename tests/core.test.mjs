@@ -72,3 +72,35 @@ test("stats summarises the dataset", function () {
   assert.ok(s.originLanguages >= 20);
   assert.ok(s.longestJourney.hops >= 5);
 });
+
+const languages = JSON.parse(readFileSync(new URL("../data/languages.json", import.meta.url), "utf8"));
+
+test("languageFamilies groups words by linguistic family", () => {
+  const fams = core.languageFamilies(words, languages);
+  assert.ok(fams.length >= 5);
+  const total = fams.reduce((acc, f) => acc + f.words, 0);
+  assert.equal(total, words.length);
+});
+
+test("filterWordsByFamily filters and sorts cleanly", () => {
+  const semitic = core.filterWordsByFamily(words, languages, { family: "Semitic", sort: "hops" });
+  assert.ok(semitic.length > 0);
+  for (let i = 1; i < semitic.length; i++) {
+    assert.ok(semitic[i - 1].path.length >= semitic[i].path.length);
+  }
+});
+
+test("buildEtymologyTreeSvg renders SVG with word and sibling links", () => {
+  const w = words[0];
+  const sibs = core.relatedWords(words, w, 2);
+  const svg = core.buildEtymologyTreeSvg(w, sibs, {});
+  assert.match(svg, /^<svg /);
+  assert.ok(svg.includes(w.word));
+});
+
+test("formatWordbookCsv exports valid CSV with header and rows", () => {
+  const csv = core.formatWordbookCsv(words.slice(0, 3));
+  const lines = csv.split("\n");
+  assert.equal(lines.length, 4);
+  assert.ok(lines[0].startsWith("Word,Origin,Root"));
+});
