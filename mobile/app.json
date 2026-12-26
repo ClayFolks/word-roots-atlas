@@ -3,7 +3,7 @@
     "name": "Word Roots Atlas",
     "slug": "word-roots-atlas",
     "version": "1.0.0",
-    "description": "Trace everyday English words back through the languages that carried them. Made by Farbod Yekta.",
+    "description": "Etymology and morphological research atlas with root networks, morpheme breakdowns and spaced-repetition study Made by Farbod Yekta.",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",

@@ -1,126 +1,65 @@
 # Word Roots Atlas
 
-**Every word carries a passport.** Word Roots Atlas traces 85 everyday English words, like *coffee*, *checkmate*, *hurricane*, *robot* and *emoji*, back through every language that carried them. It shows each word's journey as a step-by-step route, adds a word of the day, and includes a quiz where you guess where a word started.
+**Etymology & Morphological Research Atlas.** Word Roots Atlas is a research and study workspace for the classical roots behind English vocabulary. It maps each root from its Proto-Indo-European ancestor through Latin or Greek to its cognates and English derivatives, breaks any word into prefix, root and suffix, and turns vocabulary sets into a spaced-repetition deck.
 
-**Live demo:** https://clayfolks.github.io/word-roots-atlas/
-
-![Atlas home](docs/screenshots/atlas.png)
-
-## Free vs. Pro
-
-The web app is free for its core features (about 26% of the features). A one-time license key unlocks the rest.
-
-**Free for everyone:**
-
-- Browse and search the full atlas of 85 words, with origin and category filters
-- Word of the day
-- Full journeys for 22 of the 85 words, plus the word of the day
-- Languages tab overview
-
-**Pro unlocks:**
-
-- The other 63 word journeys, with the full route and "did you know?" fact
-- Live definitions from the dictionary API
-- Origin quiz with streaks, ranks and personal best
-- Passport stamps and progress
-
-- [$4.99 App Pro License](https://payhip.com/b/bJuc2)
-- [$29.99 ClayFolks All-Access Pass (All 14 Apps)](https://payhip.com/b/DQT94)
-
-To activate, click **Unlock Pro** in the app and paste the license key from your Payhip download PDF.
-The key is checked on your device, and Pro stays unlocked in that browser until you click **Clear / Lock**.
+**Live app:** https://clayfolks.github.io/word-roots-atlas/
 
 ## Features
 
-- **The atlas.** 85 words from 29 origin languages (Persian, Arabic, Sanskrit, Nahuatl, Taíno, Old Norse, Japanese, Quechua and more). You can search by word, root, meaning or any language along the way, and filter by origin or category.
-- **Journeys.** Each word shows its full route, for example Sanskrit *śarkarā* → Persian *shakar* → Arabic *sukkar* → Medieval Latin *succarum* → Old French *sucre* → English *sugar*. It also shows the first recorded date and a "did you know?" fact.
-- **Live definitions.** Each word page pulls today's meaning from the free [Free Dictionary API](https://dictionaryapi.dev/), which needs no key.
-- **Word of the day.** It is chosen by date, so everyone sees the same word on the same day.
-- **Origin quiz.** 10 multiple-choice rounds with streaks, ranks (from *Fresh Passport* to *Master Etymologist*) and a saved personal best.
-- **Passport stamps.** Words you open get stamped "visited", and your progress is saved on your device.
-- **Installable PWA.** It works offline after the first visit and supports dark mode.
-- **REST API.** A small Express server exposes the dataset. The web app uses it when it's running and falls back to the static JSON on GitHub Pages.
-- **React Native app.** An Expo app in [mobile/](mobile) uses the same data and core logic.
+- **Etymology network graph.** An interactive SVG graph for each root: Proto-Indo-European etymon, the Latin/Greek root, cognates in Greek, Sanskrit, Old English and other languages, and English derivatives. Select any derivative to analyze it.
+- **Morpheme breakdown analyzer.** Type or pick a word to see its prefix + root + suffix structure, the literal reading, and the lineage from PIE to Latin/Greek with cognates and semantic development. Curated segmentations cover 441 derived words; other words are segmented by rule, including derived forms such as *contradiction* from *contradict*.
+- **Searchable corpus.** 104 roots, 39 prefixes and 21 suffixes with language filters (Latin, Greek) and vocabulary sets for academic, GRE/advanced, medical and legal usage. Search covers roots, meanings, PIE forms, cognates and derivatives.
+- **Root dossiers.** Meaning, variants, PIE ancestor, cognates, semantic shift, vocabulary sets and a table of derived vocabulary.
+- **Spaced-repetition study deck.** SM-2 scheduling (Again / Hard / Good / Easy) with due dates, intervals, ease and lapses, saved in this browser's localStorage. Starter sets load academic, GRE, medical or legal vocabulary.
+- **Exports.** Anki-compatible tab-separated deck, CSV spreadsheet, Markdown reference and a printable reference sheet.
+- **Loanword journeys.** The original atlas of 85 everyday English words and the languages that carried them.
+- Professional dark and light themes, responsive desktop and mobile layout, keyboard shortcuts, installable offline PWA.
 
-| Word journey | Quiz | Languages | Mobile |
-| --- | --- | --- | --- |
-| ![Word](docs/screenshots/word.png) | ![Quiz](docs/screenshots/quiz.png) | ![Languages](docs/screenshots/languages.png) | ![Mobile](docs/screenshots/mobile.png) |
+## Free vs. Pro
 
-## Project structure
+The app always opens on a free tier. A one-time license key unlocks Pro.
 
-~~~text
-data/            Canonical JSON data: words.json, languages.json
-web/             Static HTML/CSS/JS PWA (no build step), deployed to GitHub Pages
-  js/core.js     Shared pure logic (search, quiz, word of the day, stats, validation)
-  js/data.js     REST API client with static-JSON fallback
-api/server.js    Express REST API, which also serves web/
-mobile/          React Native (Expo) app
-scripts/         sync-data.mjs copies data/ and core.js into web/ and mobile/
-tests/           node:test suites for the core, data, API and PWA
-~~~
+**Free:** networks, dossiers and analyzer lineage for the first 20 roots; search across the whole corpus; the morpheme analyzer for any word; a study deck built from the free roots; loanword journeys.
+
+**Pro:** networks, cognates and PIE lineage for all 104 roots; GRE, medical and legal starter decks and advanced vocabulary in the study deck; Anki, CSV, Markdown and printable exports.
+
+- [$4.99 App Pro License](https://payhip.com/b/bJuc2)
+- [$29.99 ClayFolks All-Access Pass](https://payhip.com/b/DQT94)
+
+To activate, click **Unlock Pro** in the app and paste the license key from your Payhip download. Existing Word Roots Atlas and All-Access keys keep working.
+
+## Keyboard shortcuts
+
+| Shortcut | Action |
+| --- | --- |
+| 1 – 6 | Switch views |
+| / | Focus search |
+| ← → | Previous / next root in the network |
+| Space | Reveal the study card |
+| A H G E | Grade a card: Again, Hard, Good, Easy |
+| D | Toggle light / dark mode |
+| ? | Show shortcuts |
+
+## Languages and tech stack
+
+- **Languages:** HTML5, CSS3, JavaScript (ES modules), JSON data, Node.js (REST API and tests)
+- **Frontend:** semantic HTML, CSS custom properties for theming, inline SVG network graphs, localStorage for decks and preferences, service worker + web manifest (installable PWA)
+- **Data:** web/data/morphemes.json (roots, PIE etymons, cognates, prefixes, suffixes, curated segmentations), data/words.json and data/languages.json (loanword journeys)
+- **Backend:** Node.js + Express REST API (api/server.js) for the loanword data
+- **Mobile:** React Native (Expo) companion app in mobile/
+- **Tests:** Node.js built-in test runner (node --test)
+- **Hosting:** GitHub Pages via GitHub Actions
 
 ## Run it
 
-Requires Node.js 20 or newer.
-
-### Web only (static, like GitHub Pages)
-
-~~~bash
-npx serve web          # or: python3 -m http.server -d web 8080
-~~~
-
-### Web + REST API
-
 ~~~bash
 npm install
-npm start              # http://localhost:8787 (the app shows "Live REST API")
-~~~
-
-### Mobile (Expo)
-
-~~~bash
-cd mobile
-npm install
-npx expo start         # scan the QR code with Expo Go
-~~~
-
-The mobile app uses its bundled JSON by default. To point it at the REST API, start the server and run
-`EXPO_PUBLIC_API_URL=http://<your-computer-ip>:8787 npx expo start`.
-
-### Tests
-
-~~~bash
+npm start        # web app and REST API on http://localhost:3000
 npm test
 ~~~
 
-## REST API
+## Data notes
 
-All endpoints are read-only, return JSON and send `Access-Control-Allow-Origin: *`.
+Reconstructed Proto-Indo-European forms follow standard reference conventions and are marked with an asterisk. Where no widely accepted etymon exists, the dossier says so. Rule-based segmentations are suggestions; consult a scholarly dictionary for contested etymologies.
 
-| Method | Endpoint | Description |
-| --- | --- | --- |
-| GET | `/api/health` | Service status and word count |
-| GET | `/api/words?q=&lang=&category=&limit=&offset=` | Search and filter words, with paging |
-| GET | `/api/words/:slug` | One word with its full journey and related slugs (404 if unknown) |
-| GET | `/api/languages` | All languages with family, region, colour and word count |
-| GET | `/api/languages/:id` | One language and its words |
-| GET | `/api/daily?date=YYYY-MM-DD` | Word of the day for a date (defaults to today) |
-| GET | `/api/random` | A random word |
-| GET | `/api/quiz?count=10&seed=abc` | A quiz; the same seed always gives the same quiz |
-| GET | `/api/stats` | Dataset statistics (words, languages, average hops, longest journey) |
-
-Example:
-
-~~~bash
-curl "http://localhost:8787/api/words?lang=persian&limit=3"
-~~~
-
-## Editing the data
-
-Edit `data/words.json` or `data/languages.json`, then run `npm run sync` to copy them into `web/` and `mobile/`. `npm test` checks every entry: unique slugs, known languages, a journey that ends in English, and copies that match the originals.
-
-Etymologies are short summaries based on standard etymological references, and dates are approximate. Pull requests with corrections or new words are welcome.
-
-## License
-
-[MIT](LICENSE)
+Copyright (c) 2026 ClayFolks

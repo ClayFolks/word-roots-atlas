@@ -1,5 +1,5 @@
 /* Word Roots Atlas service worker: app shell cache-first, data network-first. */
-const VERSION = "roots-v2";
+const VERSION = "roots-v3-atlas";
 const SHELL = [
   "./",
   "index.html",
@@ -8,8 +8,10 @@ const SHELL = [
   "js/core.js",
   "js/data.js",
   "js/pro-gate.js",
+  "js/morphology.js",
   "data/words.json",
   "data/languages.json",
+  "data/morphemes.json",
   "manifest.webmanifest",
   "icons/icon.svg",
   "icons/icon-192.png",

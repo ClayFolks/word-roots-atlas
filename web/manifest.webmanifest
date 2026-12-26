@@ -1,7 +1,7 @@
 {
   "name": "Word Roots Atlas",
   "short_name": "Word Roots",
-  "description": "Trace everyday English words back through the languages that carried them, with a daily word and an origin quiz. Made by Farbod Yekta.",
+  "description": "Etymology and morphological research atlas: root network graphs, morpheme breakdown analysis, a searchable corpus of Latin and Greek roots with Proto-Indo-European ancestry, and spaced-repetition study Made by Farbod Yekta.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
